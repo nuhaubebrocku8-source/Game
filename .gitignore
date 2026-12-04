@@ -1,0 +1,5 @@
+.gradle/
+build/
+android/libs/
+local.properties
+*.iml
